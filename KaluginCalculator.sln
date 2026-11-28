@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KaluginCalculator.App", "KaluginCalculator.App\KaluginCalculator.App.csproj", "{FD81099B-CAAF-4EE1-B309-64E7093C89AA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KaluginCalculator.Logic", "KaluginCalculator.Logic\KaluginCalculator.Logic.csproj", "{E77C8375-05CE-4B0D-9482-75CA694802B6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KaluginCalculator.Tests", "KaluginCalculator.Tests\KaluginCalculator.Tests.csproj", "{58B55F3B-9DF0-4F39-9F0A-3B0D9A04738D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FD81099B-CAAF-4EE1-B309-64E7093C89AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FD81099B-CAAF-4EE1-B309-64E7093C89AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FD81099B-CAAF-4EE1-B309-64E7093C89AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FD81099B-CAAF-4EE1-B309-64E7093C89AA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E77C8375-05CE-4B0D-9482-75CA694802B6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E77C8375-05CE-4B0D-9482-75CA694802B6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E77C8375-05CE-4B0D-9482-75CA694802B6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E77C8375-05CE-4B0D-9482-75CA694802B6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{58B55F3B-9DF0-4F39-9F0A-3B0D9A04738D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{58B55F3B-9DF0-4F39-9F0A-3B0D9A04738D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{58B55F3B-9DF0-4F39-9F0A-3B0D9A04738D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{58B55F3B-9DF0-4F39-9F0A-3B0D9A04738D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C27CDD26-534D-4106-8605-41068CDB3A88}
+	EndGlobalSection
+EndGlobal
